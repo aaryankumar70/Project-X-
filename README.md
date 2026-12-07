@@ -1,2 +1,2 @@
 Project is still in development phase...... 
-Beta version launch on 29 nov 
+Beta version launch on 31dec 
